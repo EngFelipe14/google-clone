@@ -1,0 +1,147 @@
+:root {
+    /* Backgrounds */
+    --fondo: #202124;
+    --words: #ffffff;
+    --background-button-primary: #303134;
+    --background-footer: #171717;
+
+    /* Medidas */
+    --word-size: 0.875rem;
+}
+
+* {
+    background-color: var(--fondo);
+    color: var(--words);
+    box-sizing: border-box;
+    font-family: arial, sans-serif;
+    font-size: var(--word-size);
+}
+
+.header {
+    position: fixed;
+    width: 100%;
+    top: 0;
+}
+
+.header__nav {
+    display: flex;
+    justify-content: space-between;
+}
+
+.header__list {
+    display: flex;
+    list-style: none;
+    justify-content: center;
+    align-items: center;
+
+    padding: 0px 10px;
+}
+
+.header__li a {
+    text-decoration: none;
+    padding: 10px;
+}
+
+.main {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    padding: 80px;
+    align-items: center;
+}
+
+.main__google {
+    padding: 0;
+    margin: 0;
+}
+
+.main__search-bar {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    width: 100%;
+    max-width: 584px;
+    height: 46px;
+    background-color: #303134;
+    border: 1px solid #5f6368;
+    border-radius: 24px;
+    padding: 0 16px;
+    margin-bottom: 15px;
+}
+
+.main__search-bar:hover {
+    background-color: #3c4043;
+    box-shadow: 0 1px 6px rgba(32, 33, 36, 0.28);
+    border-color: transparent;
+}
+
+.main__search-form {
+    flex: 1;
+    background-color: transparent;
+    height: 100%;
+}
+
+.main__search-input {
+    width: 100%;
+    background-color: transparent;
+    border: none;
+    outline: none;
+    font-size: 1rem;
+    height: 100%;
+}
+
+.main__search-icon {
+    color: #9aa0a6;
+    background-color: transparent;
+    cursor: pointer;
+}
+
+.button-primary {
+    border: none;
+    border-radius: 6px;
+    padding: 8px 16px;
+    margin: 0 4px;
+    background-color: var(--background-button-primary);
+    cursor: pointer;
+    text-decoration: none;
+}
+
+.button-primary:hover {
+    border: 1px solid #e5e5e5;
+}
+
+.footer {
+    background-color: var(--background-footer);
+    position: fixed;
+    bottom: 0;
+    width: 100vw;
+}
+
+.footer__pais {
+    margin: 15px;
+    background-color: transparent;
+}
+
+.footer__nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    background-color: transparent;
+}
+
+.footer_list {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    list-style: none;
+    padding: 0 15px;
+    background-color: transparent;
+}
+
+.footer__li a{
+    text-decoration: none;
+    color: var(--color1);
+    background-color: var(--background-footer);
+}
